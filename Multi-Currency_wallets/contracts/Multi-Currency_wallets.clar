@@ -100,7 +100,6 @@
       {base: base, quote: quote} 
       {rate: rate, decimals: decimals, last-updated: new-counter, update-counter: new-counter})
     (ok true)))
-
 ;; Wallet functions
 (define-public (deposit (currency (string-ascii 10)) (amount uint))
   (let ((current-balance (default-to u0 (get balance (map-get? user-balances {user: tx-sender, currency: currency})))))

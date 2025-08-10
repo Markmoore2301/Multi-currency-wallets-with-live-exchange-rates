@@ -132,7 +132,6 @@
   (if (is-eq exponent u7) u10000000
   (if (is-eq exponent u8) u100000000
   u1000000000))))))))))
-
 ;; Currency conversion
 (define-public (convert-currency (from-currency (string-ascii 10)) (to-currency (string-ascii 10)) (amount uint))
   (let (

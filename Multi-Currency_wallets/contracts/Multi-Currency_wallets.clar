@@ -166,7 +166,6 @@
           {balance: (+ to-balance converted-amount)})
         (ok converted-amount))
       ERR-CURRENCY-NOT-FOUND)))
-
 ;; Transfer between users
 (define-public (transfer (to principal) (currency (string-ascii 10)) (amount uint))
   (let (

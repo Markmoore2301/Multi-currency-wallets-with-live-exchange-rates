@@ -65,7 +65,6 @@
     (asserts! (is-eq tx-sender CONTRACT-OWNER) ERR-NOT-AUTHORIZED)
     (map-delete authorized-oracles oracle)
     (ok true)))
-
 ;; Currency management
 (define-public (add-currency (code (string-ascii 10)) (name (string-ascii 50)) (decimals uint))
   (begin

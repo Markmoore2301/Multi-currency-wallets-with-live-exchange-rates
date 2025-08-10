@@ -80,7 +80,6 @@
                  (map-set supported-currencies code (merge currency {is-active: false}))
                  (ok true))
       ERR-CURRENCY-NOT-FOUND)))
-
 ;; Exchange rate updates (only authorized oracles)
 (define-public (update-exchange-rate (base (string-ascii 10)) (quote (string-ascii 10)) (rate uint) (decimals uint))
   (let (
